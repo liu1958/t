@@ -7,9 +7,9 @@
 
 # Site Settings
 locale                   : "en-US"
-title                    : "Joel Reis / About me"
+title                    : "cc / About me"
 title_separator          : "-"
-name                     : &name "Joel Reis"
+name                     : &name "cc"
 description              : &description "personal description"
 url                      : https://joelreis.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
