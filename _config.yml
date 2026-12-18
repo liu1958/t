@@ -81,7 +81,7 @@ analytics:
 # Site Author
 author:
   name             : "cc"
-  avatar           : "profile.jpg"
+  avatar           : "/images/profile.jpg"
   flag             : "macau-flag.png"
   location         : "Macau, China"
   linkedin         : "https://www.linkedin.com/in/pancheng-liu-481393354"
